@@ -188,7 +188,7 @@
   },
   "resolutions": {
     "form-data": "3.0.5",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "launch-editor": "2.14.2",
     "undici": "7.30.2",
     "word-wrap": "^1.2.4",
